@@ -1,0 +1,43 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Set by GitHub Actions when you add your own signing key (see README).
+def keystorePath = System.getenv('KEYSTORE_FILE')
+
+android {
+    namespace 'com.maha609im.ponnokhata'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.maha609im.ponnokhata'
+        minSdk 26
+        targetSdk 34
+        // Goes up on every GitHub build, so a new APK installs as an update.
+        versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as Integer)
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        if (keystorePath) {
+            own {
+                storeFile file(keystorePath)
+                storePassword System.getenv('KEYSTORE_PASSWORD')
+                keyAlias 'ponno'
+                keyPassword System.getenv('KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig keystorePath ? signingConfigs.own : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

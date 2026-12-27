@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="1536" android:viewportHeight="1536">
+    <!-- Same design as the website icon (public/favicon.png) -->
+    <group android:translateX="256" android:translateY="256">
+        <path android:fillColor="#FFFFFF" android:pathData="M289,205H710A75,75 0,0 1,785 280V744A75,75 0,0 1,710 819H289Z" />
+        <path android:fillColor="#FED7AA" android:pathData="M290,205A51,51 0,0 1,341 256V768A51,51 0,0 1,239 768V256A51,51 0,0 1,290 205Z" />
+        <path android:fillColor="#EA580C" android:pathData="M427,307H452A17,17 0,0 1,469 324V350A17,17 0,0 1,452 367H427A17,17 0,0 1,410 350V324A17,17 0,0 1,427 307Z" />
+        <path android:fillColor="#EA580C" android:pathData="M427,427H452A17,17 0,0 1,469 444V469A17,17 0,0 1,452 486H427A17,17 0,0 1,410 469V444A17,17 0,0 1,427 427Z" />
+        <path android:fillColor="#CBD5E1" android:pathData="M537,320H674A17,17 0,0 1,674 354H537A17,17 0,0 1,537 320Z" />
+        <path android:fillColor="#CBD5E1" android:pathData="M537,440H674A17,17 0,0 1,674 474H537A17,17 0,0 1,537 440Z" />
+        <path android:fillColor="#F97316" android:pathData="M395,718L490,631Q502,623 515,630L569,664L676,557L649,529L751,512L734,614L706,587L588,705Q575,717 560,709L506,675L425,749Q410,762 395,749Q382,734 395,718Z" />
+    </group>
+</vector>
